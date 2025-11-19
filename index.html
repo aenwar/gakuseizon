@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anwar – Thumbnail Designer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+        :root {
+            --bg: #f5f7ff;
+            --text: #111;
+            --muted: #555;
+            --card: #ffffff;
+            --accent: #1a73e8;
+            --radius: 12px;
+            --max: 960px;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: "Inter", sans-serif;
+            background: var(--bg);
+            display: flex;
+            justify-content: center;
+        }
+        .wrap {
+            width: 100%;
+            max-width: var(--max);
+            background: var(--card);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: 0 8px 30px rgba(0, 0, 50, 0.08);
+        }
+        h1, h2 { font-family: "Poppins", sans-serif; margin-bottom: 10px; }
+        p { color: var(--muted); }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .primary { background: var(--accent); color: #fff; }
+        .outline { border: 2px solid var(--accent); color: var(--accent); }.section { margin-top: 40px; }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+    .grid img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: var(--radius);
+    }
+
+    .ba-grid {
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .ba { background: #f0f3ff; padding: 15px; border-radius: var(--radius); }
+    .ba img { width: 100%; border-radius: 8px; height: 220px; object-fit: cover; }
+
+    @media (max-width: 760px) {
+        .grid { grid-template-columns: 1fr; }
+        .ba-grid { grid-template-columns: 1fr; }
+    }
+</style>
+
+</head>
+<body>
+    <div class="wrap">
+        <h1>Professional YouTube Thumbnail Designer</h1>
+        <p>I create high-quality, high-CTR YouTube thumbnails that boost views and engagement.</p>
+        <a class="btn primary" href="#contact">Get Free Sample</a>
+        <a class="btn outline" href="#contact">Contact</a><div class="section">
+        <h2>My Work (Before / After)</h2>
+        <p>Here are sample before–after thumbnails. Replace with your real work anytime.</p>
+
+        <div class="ba-grid">
+            <div class="ba">
+                <h3>Before</h3>
+                <img src="https://via.placeholder.com/600x350?text=Before+Thumbnail" />
+            </div>
+            <div class="ba">
+                <h3>After</h3>
+                <img src="https://via.placeholder.com/600x350?text=After+Thumbnail" />
+            </div>
+        </div>
+
+        <div class="ba-grid">
+            <div class="ba">
+                <h3>Before</h3>
+                <img src="https://via.placeholder.com/600x350?text=Before+2" />
+            </div>
+            <div class="ba">
+                <h3>After</h3>
+                <img src="https://via.placeholder.com/600x350?text=After+2" />
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Pricing</h2>
+        <p>Simple transparent pricing designed for creators.</p>
+        <ul>
+            <li><b>₹150</b> per thumbnail</li>
+            <li><b>₹750</b> weekly pack (5 thumbnails)</li>
+            <li><b>₹3000</b> monthly pack (20 thumbnails)</li>
+            <li>Free sample for new clients</li>
+        </ul>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact Me</h2>
+        <p>Ready to work together?</p>
+        <p>
+            📱 WhatsApp: <b>7292919192</b><br />
+            📧 Email: <b>gakuseizon@gmail.com</b><br />
+            📸 Instagram: (coming soon)
+        </p>
+
+        <a class="btn primary" href="https://wa.me/917292919192">Message on WhatsApp</a>
+        <a class="btn outline" href="mailto:gakuseizon@gmail.com">Email Me</a>
+    </div>
+</div>
+
+</body>
+</html>
